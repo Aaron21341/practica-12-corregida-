@@ -2,7 +2,6 @@ package Contactos;
 import java.io.FileWriter; 
 import java.io.IOException; 
 import java.io.PrintWriter; 
-import java.util.Scanner; 
 import javax.swing.JOptionPane; 
 public class AgregarContactos { 
 public void agregaContacto() { 
@@ -19,7 +18,7 @@ telefono = (JOptionPane.showInputDialog("Teléfono: "));
 sexo = (JOptionPane.showInputDialog("Sexo: ")); 
 ocupacion = (JOptionPane.showInputDialog("Ocupación: "));
 edad=Integer.parseInt(JOptionPane.showInputDialog("Edad: ")); 
-wr.println(nombre+" "+direccion+" "+telefono +" "+sexo+" "+edad); 
+wr.println(nombre+" "+direccion+" "+telefono+" "+sexo+" "+ocupacion+" "+edad);
 wr.close(); 
 w.close(); 
 } catch (IOException ex) { 
